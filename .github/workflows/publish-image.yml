@@ -1,12 +1,12 @@
 # Builds the container image of this application and publishes it to GitHub Container Registry (ghcr.io),
 # for the combined Duck agents demo (duck-agents-demo). New file only: nothing else in the repository depends on it.
-# Runs on every push to the salesdemo branch, or by hand (Actions tab > Publish image > Run workflow).
+# Runs on every push to the main branch, or by hand (Actions tab > Publish image > Run workflow).
 # The image is ghcr.io/<owner>/duckphysicaltherapyclinic:<branch name>, for Intel and Apple Silicon computers.
 name: Publish image
 
 on:
   push:
-    branches: [salesdemo]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
